@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Каталог мемов — Rjoker</title>
+	<link rel="stylesheet" href="styles.css">
+	<style>
+		/* Стили именно для каталога */
+		.catalog-grid {
+			display: grid;
+			grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+			gap: 25px;
+			margin-top: 30px;
+		}
+
+		.meme-card {
+			background: white;
+			border-radius: 12px;
+			overflow: hidden;
+			box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+			transition: transform 0.3s, box-shadow 0.3s;
+		}
+
+		.meme-card:hover {
+			transform: translateY(-5px);
+			box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+		}
+
+		.meme-card img {
+			width: 100%;
+			height: 250px;
+			object-fit: cover;
+			display: block;
+		}
+
+		.meme-info {
+			padding: 15px;
+		}
+
+		.meme-info h3 {
+			margin: 0 0 10px;
+			font-size: 1.2em;
+			color: #2d3436;
+		}
+
+		.meme-info p {
+			font-size: 0.95em;
+			color: #636e72;
+			margin: 8px 0;
+		}
+
+		.specs {
+			font-size: 0.85em;
+			color: #74b9ff;
+			margin-top: 10px;
+			border-top: 1px dashed #ddd;
+			padding-top: 10px;
+		}
+
+		.specs span {
+			display: block;
+			margin: 3px 0;
+		}
+	</style>
+</head>
+<body>
+	<!-- Шапка сайта -->
+	<header class="header">
+		<div class="container">
+			<div class="logo">
+				<img src="header.gif" alt="Логотип Rjoker" class="logo-img">
+				<div class="logo-text">
+					<h1>Rjoker</h1>
+					<p>Магазин мемов, от которых ты реально заржёшь!</p>
+				</div>
+			</div>
+			<nav class="menu">
+				<ul>
+					<li><a href="index.html">Главная</a></li>
+					<li><a href="about.html">О Компании</a></li>
+					<li><a href="price.html">Прайс-лист</a></li>
+					<li><a href="index.html#contacts">Контакты</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<!-- Заголовок каталога -->
+	<main class="catalog-page">
+		<div class="container">
+			<h1>Каталог мемов</h1>
+			<p class="page-intro">20 самых острых, свежих и радиоактивных мемов из нашей коллекции. Все протестированы в Зоне!</p>
+
+			<!-- Сетка мемов -->
+			<div class="catalog-grid">
+			<!-- Мем 1 -->
+				<div class="meme-card">
+				<img src="memes/meme01.jpg" alt="Мем: Ребёнок в коляске">
+				<div class="meme-info">
+					<h3>Ребёнок в коляске</h3>
+					<p>Когда ты невинная жертва системы, а система — курит в твою сторону.</p>
+					<div class="specs">
+					<span class="spec">Особенность: Психологическая травма</span>
+					<span class="spec">Характеристика: Смех&nbsp;—&nbsp;30%, Крик&nbsp;—&nbsp;70%</span>
+					</div>
+				</div>
+				</div>
+
+				<!-- Мем 2 -->
+				<div class="meme-card">
+				<img src="memes/meme02.jpg" alt="Мем: Эволюция хорька">
+				<div class="meme-info">
+					<h3>Эволюция хорька</h3>
+					<p>От креветки до хаоса за 6 месяцев. Биология — это магия.</p>
+					<div class="specs">
+					<span class="spec">Особенность: Научно-популярный</span>
+					<span class="spec">Характеристика: Умиление&nbsp;—&nbsp;200%</span>
+					</div>
+				</div>
+				</div>
+
+				<!-- Мем 3 -->
+				<div class="meme-card">
+				<img src="memes/meme03.jpg" alt="Мем: Бабл ти с салом">
+				<div class="meme-info">
+					<h3>Бабл ти с салом</h3>
+					<p>Фьюжн-кухня от бабушки из альтернативной реальности. Пьётся на одном дыхании (и потом ещё два дня).</p>
+					<div class="specs">
+					<span class="spec">Особенность: Гастрономический шок</span>
+					<span class="spec">Характеристика: Вкус&nbsp;—&nbsp;???, Здоровье&nbsp;—&nbsp;-50 hp</span>
+					</div>
+				</div>
+				</div>
+
+				<!-- Мем 4 -->
+				<div class="meme-card">
+				<img src="memes/meme04.jpg" alt="Мем: To say weird stuff">
+				<div class="meme-info">
+					<h3>To Say Weird Stuff</h3>
+					<p>Когда внутренний хаос требует выхода, а выход — только в ванной с камерой.</p>
+					<div class="specs">
+					<span class="spec">Особенность: Экзистенциальный кризис</span>
+					<span class="spec">Характеристика: Странность&nbsp;—&nbsp;MAX</span>
+					</div>
+				</div>
+				</div>
+
+				<!-- Мем 5 -->
+				<div class="meme-card">
+				<img src="memes/meme05.jpg" alt="Мем: Битый час">
+				<div class="meme-info">
+					<h3>Битый час</h3>
+					<p>Философский вопрос от кота, который сам себя бил. И теперь жалуется.</p>
+					<div class="specs">
+					<span class="spec">Особенность: Саморефлексия</span>
+					<span class="spec">Характеристика: Логика&nbsp;—&nbsp;0%, Харизма&nbsp;—&nbsp;100%</span>
+					</div>
+				</div>
+				</div>
+
+				<!-- Мем 6 -->
+				<div class="meme-card">
+				<img src="memes/meme06.jpg" alt="Мем: +5 -10">
+				<div class="meme-info">
+					<h3>+5 Armor, -10 Intelligence</h3>
+					<p>Когда стиль важнее разума. Лапша — твой шлем, глупость — твоя сила.</p>
+					<div class="specs">
+					<span class="spec">Особенность: Геймерская сборка</span>
+					<span class="spec">Характеристика: Броня&nbsp;—&nbsp;+5, IQ&nbsp;—&nbsp;-10</span>
+					</div>
+				</div>
+				</div>
+
+				<!-- Мем 7 -->
+				<div class="meme-card">
+				<img src="memes/meme07.jpg" alt="Мем: Фурри художник">
+				<div class="meme-info">
+					<h3>Фурри-художник в шоке</h3>
+					<p>Когда тебе заказывают «просто человека», а ты — мастер антропоморфных лис с душой.</p>
+					<div class="specs">
+					<span class="spec">Особенность: Профессиональная драма</span>
+					<span class="spec">Характеристика: Эмпатия&nbsp;—&nbsp;∞, Терпение&nbsp;—&nbsp;0%</span>
+					</div>
+				</div>
+				</div>
+
+				<!-- Мем 8 -->
+				<div class="meme-card">
+				<img src="memes/meme08.jpg" alt="Мем: IP address">
+				<div class="meme-info">
+					<h3>IP Address?</h3>
+					<p>Когда понимаешь, что твои лужи — теперь в базе данных ФСБ.</p>
+					<div class="specs">
+					<span class="spec">Особенность: Паранойя уровня «мем»</span>
+					<span class="spec">Характеристика: Конспирология&nbsp;—&nbsp;11/10</span>
+					</div>
+				</div>
+				</div>
+
+				<!-- Мем 9 -->
+				<div class="meme-card">
+				<img src="memes/meme09.jpg" alt="Мем: Uma Musume">
+				<div class="meme-info">
+					<h3>Uma Musume в Steam</h3>
+					<p>Конь мечтает о скачках, но пока скачивает игры. И да, он знает про региональные ограничения.</p>
+					<div class="specs">
+					<span class="spec">Особенность: Геймерская идентичность</span>
+					<span class="spec">Характеристика: Трава&nbsp;—&nbsp;0%, Steam&nbsp;—&nbsp;100%</span>
+					</div>
+				</div>
+				</div>
+
+				<!-- Мем 10 -->
+				<div class="meme-card">
+				<img src="memes/meme10.jpg" alt="Мем: Мишка">
+				<div class="meme-info">
+					<h3>Мишка-терапевт</h3>
+					<p>Не хочешь говорить о чувствах? Тогда я тебя съем. Это не угроза — это забота.</p>
+					<div class="specs">
+					<span class="spec">Особенность: Агрессивная поддержка</span>
+					<span class="spec">Характеристика: Терапия&nbsp;—&nbsp;50/50</span>
+					</div>
+				</div>
+				</div>
+
+				<!-- Мем 11 -->
+				<div class="meme-card">
+				<img src="memes/meme11.jpg" alt="Мем: Кот плачет">
+				<div class="meme-info">
+					<h3>Я не хочу в школу</h3>
+					<p>Когда сухой корм — это твоя школьная форма, а палочки — твои надежды.</p>
+					<div class="specs">
+					<span class="spec">Особенность: Детская травма</span>
+					<span class="spec">Характеристика: Слёзы&nbsp;—&nbsp;солёные, Корм&nbsp;—&nbsp;нет</span>
+					</div>
+				</div>
+				</div>
+
+				<!-- Мем 12 -->
+				<div class="meme-card">
+				<img src="memes/meme12.jpg" alt="Мем: Кот врач">
+				<div class="meme-info">
+					<h3>Кот-медсестра</h3>
+					<p>Профессиональный подход к деликатным вопросам. Простата — не шутка!</p>
+					<div class="specs">
+					<span class="spec">Особенность: Медицинская этика</span>
+					<span class="spec">Характеристика: Щекотно&nbsp;—&nbsp;100%</span>
+					</div>
+				</div>
+				</div>
+
+				<!-- Мем 13 -->
+				<div class="meme-card">
+				<img src="memes/meme13.jpg" alt="Мем: Днд">
+				<div class="meme-info">
+					<h3>Не кормите белок!</h3>
+					<p>Они не едят орехи — они катают дайсы. Это не вредители, это друиды.</p>
+					<div class="specs">
+					<span class="spec">Особенность: Экологичный геймдизайн</span>
+					<span class="spec">Характеристика: Криты&nbsp;—&nbsp;часто, Орехи&nbsp;—&nbsp;никогда</span>
+					</div>
+				</div>
+				</div>
+
+				<!-- Мем 14 -->
+				<div class="meme-card">
+				<img src="memes/meme14.jpg" alt="Мем: Попався">
+				<div class="meme-info">
+					<h3>Попався</h3>
+					<p>Когда ты настолько в расслабоне, что даже грамматика сдалась.</p>
+					<div class="specs">
+					<span class="spec">Особенность: Языковой коллапс</span>
+					<span class="spec">Характеристика: Осознанность&nbsp;—&nbsp;0, Вибрации&nbsp;—&nbsp;чистые</span>
+					</div>
+				</div>
+				</div>
+
+				<!-- Мем 15 -->
+				<div class="meme-card">
+				<img src="memes/meme15.jpg" alt="Мем: Домашнее насилие">
+				<div class="meme-info">
+					<h3>Капибара-дипломат</h3>
+					<p>Локальные конфликты — не для меня. Я за глобальный мир… и воду по колено.</p>
+					<div class="specs">
+					<span class="spec">Особенность: Международная политика</span>
+					<span class="spec">Характеристика: Спокойствие&nbsp;—&nbsp;MAX, Агрессия&nbsp;—&nbsp;0</span>
+					</div>
+				</div>
+				</div>
+
+				<!-- Мем 16 -->
+				<div class="meme-card">
+				<img src="memes/meme16.jpg" alt="Мем: Будни хирургов">
+				<div class="meme-info">
+					<h3>Будни хирургов</h3>
+					<p>Когда пациент — арбуз, а ты — кот с дипломом и нервами на пределе.</p>
+					<div class="specs">
+					<span class="spec">Особенность: Медицинский абсурд</span>
+					<span class="spec">Характеристика: Стресс&nbsp;—&nbsp;999, Арбуз&nbsp;—&nbsp;1</span>
+					</div>
+				</div>
+				</div>
+			</div>
+		</div>
+	</main>
+
+	<!-- Подвал -->
+	<footer class="footer">
+		<div class="container">
+			<p>&copy; 2025 Rjoker — магазин мемов. Все права защищены (кроме мемов — они свободны!).</p>
+		</div>
+	</footer>
+</body>
+</html>

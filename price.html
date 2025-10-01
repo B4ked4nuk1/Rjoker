@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Прайс-лист — Rjoker</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Стили именно для прайс-листа */
+    .price-page {
+      padding: 40px 0;
+    }
+
+    .price-page h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #2d3436;
+    }
+
+    .price-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 auto;
+      max-width: 900px;
+      font-size: 1em;
+    }
+
+    /* Заголовки таблицы */
+    .price-table th {
+      background-color: #6c5ce7; /* фиолетовый */
+      color: white;
+      padding: 14px 12px;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    /* Обычные ячейки */
+    .price-table td {
+      padding: 12px;
+      text-align: center;
+      border-bottom: 1px solid #ddd;
+    }
+
+    /* Цвета для типов ячеек */
+    .service {
+      background-color: #f7f9fc;
+      text-align: left;
+      font-weight: bold;
+      color: #2d3436;
+    }
+
+    .description {
+      background-color: #f1f2f6;
+      font-size: 0.95em;
+      color: #636e72;
+    }
+
+    .price {
+      background-color: #00b894; /* зелёный — цена */
+      color: white;
+      font-weight: bold;
+      font-size: 1.1em;
+    }
+
+    .note {
+      background-color: #fdcb6e; /* жёлтый — примечание */
+      font-size: 0.9em;
+      color: #2d3436;
+    }
+
+    /* Чётные строки — чуть темнее для удобства чтения */
+    .price-table tr:nth-child(even) .service {
+      background-color: #eef2f7;
+    }
+    .price-table tr:nth-child(even) .description {
+      background-color: #e8eaed;
+    }
+
+    /* Адаптивность: на мобильных — горизонтальный скролл */
+    @media (max-width: 600px) {
+      .price-table-wrapper {
+        overflow-x: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Шапка сайта -->
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <img src="header.gif" alt="Логотип Rjoker" class="logo-img">
+        <div class="logo-text">
+          <h1>Rjoker</h1>
+          <p>Магазин мемов, от которых ты реально заржёшь!</p>
+        </div>
+      </div>
+      <nav class="menu">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">О Компании</a></li>
+          <li><a href="catalog.html">Каталог мемов</a></li>
+          <li><a href="index.html#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Прайс-лист -->
+  <main class="price-page">
+    <div class="container">
+      <h1>Прайс-лист на мемные услуги</h1>
+      <div class="price-table-wrapper">
+        <table class="price-table">
+          <thead>
+            <tr>
+              <th>Услуга</th>
+              <th>Описание</th>
+              <th>Цена</th>
+              <th>Примечание</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="service">Печать мема на трусах</td>
+              <td class="description">Индивидуальный дизайн на хлопке. Стирка до 3 раз — мем выцветает, но остаётся в сердце.</td>
+              <td class="price">1 200 деняк</td>
+              <td class="note">Размеры: S–XXXL. Не подходит для серьёзных встреч.</td>
+            </tr>
+            <tr>
+              <td class="service">Передача мема по радио (азбука Морзе)</td>
+              <td class="description">Ваш мем будет транслироваться в эфир частотой 404 kHz. Ловите на старом приёмнике!</td>
+              <td class="price">3 500 деняк</td>
+              <td class="note">Длительность: до 10 сек. Гарантия смеха — 0%.</td>
+            </tr>
+            <tr>
+              <td class="service">Мем в формате NFT (на блокчейне)</td>
+              <td class="description">Цифровой мем, который никто не поймёт, но все купят.</td>
+              <td class="price">0.5 ETH (многа деняк)</td>
+              <td class="note">Газ — за ваш счёт. Смарт-контракт написан котом.</td>
+            </tr>
+            <tr>
+              <td class="service">Гравировка мема на графитовом стержне</td>
+              <td class="description">Мини-версия мема на обломке из ЧАЭС. Радиоактивность в подарок!</td>
+              <td class="price">8 888 деняк</td>
+              <td class="note">Только для офиса 666. Доставка — на дроне.</td>
+            </tr>
+            <tr>
+              <td class="service">Мемная рассылка «Утро с Rjoker»</td>
+              <td class="description">Каждое утро — свежий мем в Telegram. Идеально для депрессии.</td>
+              <td class="price">299 деняк/мес</td>
+              <td class="note">Отписка — только через жертву кота.</td>
+            </tr>
+            <tr>
+              <td class="service">3D-печать мема в виде фигурки</td>
+              <td class="description">Пластиковая статуэтка вашего любимого мема. Высота — 10 см.</td>
+              <td class="price">2 500 деняк</td>
+              <td class="note">Не ест, не пьёт, но смотрит осуждающе.</td>
+            </tr>
+            <tr>
+              <td class="service">Мем на воздушном шаре</td>
+              <td class="description">Напечатаем мем на шаре и запустим в небо. Увидят все — пока не лопнет.</td>
+              <td class="price">4 200 деняк</td>
+              <td class="note">Экологично? Нет. Эпично? Да.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <!-- Подвал -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Rjoker — магазин мемов. Все права защищены (кроме мемов — они свободны!).</p>
+    </div>
+  </footer>
+</body>
+</html>
