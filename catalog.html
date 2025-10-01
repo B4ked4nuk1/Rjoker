@@ -17,21 +17,35 @@
 		.meme-card {
 			background: white;
 			border-radius: 12px;
-			overflow: hidden;
+			overflow: visible; /* ← КЛЮЧЕВОЕ: разрешаем дочерним элементам выходить за границы */
 			box-shadow: 0 4px 10px rgba(0,0,0,0.1);
 			transition: transform 0.3s, box-shadow 0.3s;
-		}
-
-		.meme-card:hover {
-			transform: translateY(-5px);
-			box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+			position: relative; /* чтобы z-index работал */
+			z-index: 1;
 		}
 
 		.meme-card img {
 			width: 100%;
-			height: 250px;
+			max-height: 250px;
+			height: auto;
 			object-fit: cover;
 			display: block;
+			border-radius: 12px 12px 0 0;
+			transition: all 0.4s ease;
+			/* Ничего не обрезаем — overflow у родителя = visible */
+		}
+		
+		.meme-card:hover {
+			z-index: 10; /* чтобы увеличенная картинка не пряталась под соседями */
+			transform: translateY(-5px);
+			box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+		}
+
+		.meme-card:hover img {
+			transform: scale(1.2); /* увеличиваем на 10% */
+			max-height: 400px;
+			cursor: zoom-in;
+			border-radius: 0;
 		}
 
 		.meme-info {
